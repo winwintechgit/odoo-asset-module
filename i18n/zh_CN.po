@@ -1,0 +1,337 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* custom_asset_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 02:07+0000\n"
+"PO-Revision-Date: 2026-04-09 02:07+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_form
+msgid "Accounts"
+msgstr "会计科目"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__accumulated_depreciation_account_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__accumulated_depreciation_account_id
+msgid "Accumulated Depreciation Account"
+msgstr "累计折旧科目"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__active
+msgid "Active"
+msgstr "启用"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__amount
+msgid "Amount"
+msgstr "金额"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__asset_id
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Asset"
+msgstr "资产"
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_asset_asset
+msgid "Asset Card"
+msgstr "资产卡片"
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_asset_depreciation_line
+msgid "Asset Depreciation Line"
+msgstr "折旧明细行"
+
+#. module: custom_asset_management
+#: model:ir.actions.server,name:custom_asset_management.ir_cron_post_asset_depreciation_ir_actions_server
+msgid "Asset Depreciation: Post Due Entries"
+msgstr "资产折旧：生成到期凭证"
+
+#. module: custom_asset_management
+#: model:ir.ui.menu,name:custom_asset_management.menu_asset_management_root
+msgid "Asset Management"
+msgstr "资产管理"
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_asset_model
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__asset_model_id
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_form
+msgid "Asset Model"
+msgstr "资产模型"
+
+#. module: custom_asset_management
+#: model:ir.actions.act_window,name:custom_asset_management.action_asset_models
+#: model:ir.ui.menu,name:custom_asset_management.menu_asset_models
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_list
+msgid "Asset Models"
+msgstr "资产模型"
+
+#. module: custom_asset_management
+#: model:ir.actions.act_window,name:custom_asset_management.action_assets
+#: model:ir.ui.menu,name:custom_asset_management.menu_asset_assets
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_list
+msgid "Assets"
+msgstr "资产卡片"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Close"
+msgstr "关闭"
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_asset__state__closed
+msgid "Closed"
+msgstr "已关闭"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__company_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__company_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Compute Depreciation"
+msgstr "计算折旧"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__create_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__create_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__create_uid
+msgid "Created by"
+msgstr "创建者"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__create_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__create_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__create_date
+msgid "Created on"
+msgstr "创建时间"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__cumulative_amount
+msgid "Cumulative Amount"
+msgstr "累计折旧额"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__currency_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__currency_id
+msgid "Currency"
+msgstr "币种"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__current_book_value
+msgid "Current Book Value"
+msgstr "当前账面价值"
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_model__depreciation_method__declining_balance
+msgid "Declining-balance"
+msgstr "余额递减法"
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Depreciable amount must be greater than 0."
+msgstr "可折旧金额必须大于0。"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_form
+msgid "Depreciation"
+msgstr "折旧"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__depreciation_date
+msgid "Depreciation Date"
+msgstr "折旧日期"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__move_id
+msgid "Depreciation Entry"
+msgstr "折旧凭证"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__depreciation_expense_account_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__depreciation_expense_account_id
+msgid "Depreciation Expense Account"
+msgstr "折旧费用科目"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__journal_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__journal_id
+msgid "Depreciation Journal"
+msgstr "折旧日记账"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__depreciation_method
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__depreciation_method
+msgid "Depreciation Method"
+msgstr "折旧方法"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Depreciation Rules"
+msgstr "折旧规则"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__depreciation_schedule_ids
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Depreciation Schedule"
+msgstr "折旧计划"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_account_move__display_name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__display_name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__display_name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_asset__state__draft
+msgid "Draft"
+msgstr "草稿"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__duration
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__duration
+msgid "Duration (Months)"
+msgstr "折旧期限（月）"
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Duration must be greater than 0."
+msgstr "折旧期限必须大于0。"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__fixed_asset_account_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__fixed_asset_account_id
+msgid "Fixed Asset Account"
+msgstr "固定资产科目"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_account_move__id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__id
+msgid "ID"
+msgstr "ID"
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_account_move
+msgid "Journal Entry"
+msgstr "日记账分录"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__write_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__write_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__write_uid
+msgid "Last Updated by"
+msgstr "最后更新者"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__write_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__write_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__write_date
+msgid "Last Updated on"
+msgstr "最后更新时间"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__name
+msgid "Name"
+msgstr "名称"
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "No general journal found to post depreciation entries."
+msgstr "未找到一般日记账用于生成折旧凭证。"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__original_value
+msgid "Original Value"
+msgstr "资产原值"
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Original value must be greater than 0."
+msgstr "资产原值必须大于0。"
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Please set the purchase date first."
+msgstr "请先设置采购日期。"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Post Due Depreciation"
+msgstr "生成当期折旧凭证"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__purchase_date
+msgid "Purchase Date"
+msgstr "采购日期"
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_asset__state__running
+msgid "Running"
+msgstr "运行中"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__salvage_value_rate
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__salvage_value_rate
+msgid "Salvage Value Rate (%)"
+msgstr "残值率（%）"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Set Running"
+msgstr "启用"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Source"
+msgstr "来源"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__purchase_move_id
+msgid "Source Bill"
+msgstr "来源账单"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__purchase_move_line_id
+msgid "Source Bill Line"
+msgstr "来源账单行"
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__state
+msgid "State"
+msgstr "状态"
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_model__depreciation_method__straight_line
+msgid "Straight-line"
+msgstr "直线法"
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Unsupported depreciation method."
+msgstr "不支持的折旧方法。"

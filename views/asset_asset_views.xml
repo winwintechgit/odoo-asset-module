@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_asset_asset_list" model="ir.ui.view">
+            <field name="name">asset.asset.list</field>
+            <field name="model">asset.asset</field>
+            <field name="arch" type="xml">
+                <list string="Assets">
+                    <field name="name"/>
+                    <field name="asset_model_id"/>
+                    <field name="purchase_date"/>
+                    <field name="original_value"/>
+                    <field name="current_book_value"/>
+                    <field name="state"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_asset_asset_form" model="ir.ui.view">
+            <field name="name">asset.asset.form</field>
+            <field name="model">asset.asset</field>
+            <field name="arch" type="xml">
+                <form string="Asset">
+                    <header>
+                        <button name="action_compute_depreciation" type="object" string="Compute Depreciation" class="btn-primary" invisible="state == 'closed'"/>
+                        <button name="action_post_due_depreciation" type="object" string="Post Due Depreciation" class="btn-secondary" invisible="state != 'running'"/>
+                        <button name="action_set_running" type="object" string="Set Running" class="btn-secondary" invisible="state != 'draft'"/>
+                        <button name="action_set_closed" type="object" string="Close" class="btn-secondary" invisible="state == 'closed'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,running,closed"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="name"/>
+                                <field name="asset_model_id"/>
+                                <field name="company_id" groups="base.group_multi_company"/>
+                            </group>
+                            <group>
+                                <field name="purchase_date"/>
+                                <field name="original_value"/>
+                                <field name="current_book_value" readonly="1"/>
+                            </group>
+                        </group>
+
+                        <group string="Depreciation Rules">
+                            <field name="depreciation_method" readonly="1"/>
+                            <field name="duration" readonly="1"/>
+                            <field name="salvage_value_rate" widget="percentage" readonly="1"/>
+                        </group>
+
+                        <group string="Accounts">
+                            <field name="fixed_asset_account_id" readonly="1"/>
+                            <field name="accumulated_depreciation_account_id" readonly="1"/>
+                            <field name="depreciation_expense_account_id" readonly="1"/>
+                            <field name="journal_id" readonly="1"/>
+                        </group>
+
+                        <group string="Source">
+                            <field name="purchase_move_id" readonly="1"/>
+                            <field name="purchase_move_line_id" readonly="1"/>
+                        </group>
+
+                        <notebook>
+                            <page string="Depreciation Schedule">
+                                <field name="depreciation_schedule_ids" context="{'default_company_id': company_id}" nolabel="1">
+                                    <list create="false" delete="false">
+                                        <field name="depreciation_date"/>
+                                        <field name="amount"/>
+                                        <field name="cumulative_amount"/>
+                                        <field name="move_id"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+    </data>
+</odoo>
+

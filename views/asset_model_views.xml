@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_asset_model_list" model="ir.ui.view">
+            <field name="name">asset.model.list</field>
+            <field name="model">asset.model</field>
+            <field name="arch" type="xml">
+                <list string="Asset Models">
+                    <field name="name"/>
+                    <field name="depreciation_method"/>
+                    <field name="duration"/>
+                    <field name="salvage_value_rate" widget="percentage"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                    <field name="active"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_asset_model_form" model="ir.ui.view">
+            <field name="name">asset.model.form</field>
+            <field name="model">asset.model</field>
+            <field name="arch" type="xml">
+                <form string="Asset Model">
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="active"/>
+                        </group>
+                        <group string="Depreciation">
+                            <field name="depreciation_method"/>
+                            <field name="duration"/>
+                            <field name="salvage_value_rate" widget="percentage"/>
+                        </group>
+                        <group string="Accounts">
+                            <field name="fixed_asset_account_id"/>
+                            <field name="accumulated_depreciation_account_id"/>
+                            <field name="depreciation_expense_account_id"/>
+                            <field name="journal_id"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+    </data>
+</odoo>
+

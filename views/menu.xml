@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="action_asset_models" model="ir.actions.act_window">
+            <field name="name">Asset Models</field>
+            <field name="res_model">asset.model</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <record id="action_assets" model="ir.actions.act_window">
+            <field name="name">Assets</field>
+            <field name="res_model">asset.asset</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <menuitem id="menu_asset_management_root"
+                  name="Asset Management"
+                  sequence="60"
+                  groups="account.group_account_user"/>
+
+        <menuitem id="menu_asset_assets"
+                  name="Assets"
+                  parent="menu_asset_management_root"
+                  action="action_assets"
+                  sequence="10"/>
+
+        <menuitem id="menu_asset_models"
+                  name="Asset Models"
+                  parent="menu_asset_management_root"
+                  action="action_asset_models"
+                  sequence="20"/>
+    </data>
+</odoo>
+

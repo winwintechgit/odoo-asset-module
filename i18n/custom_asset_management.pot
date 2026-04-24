@@ -1,0 +1,336 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* custom_asset_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 02:07+0000\n"
+"PO-Revision-Date: 2026-04-09 02:07+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_form
+msgid "Accounts"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__accumulated_depreciation_account_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__accumulated_depreciation_account_id
+msgid "Accumulated Depreciation Account"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__active
+msgid "Active"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__amount
+msgid "Amount"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__asset_id
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Asset"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_asset_asset
+msgid "Asset Card"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_asset_depreciation_line
+msgid "Asset Depreciation Line"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.actions.server,name:custom_asset_management.ir_cron_post_asset_depreciation_ir_actions_server
+msgid "Asset Depreciation: Post Due Entries"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.ui.menu,name:custom_asset_management.menu_asset_management_root
+msgid "Asset Management"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_asset_model
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__asset_model_id
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_form
+msgid "Asset Model"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.actions.act_window,name:custom_asset_management.action_asset_models
+#: model:ir.ui.menu,name:custom_asset_management.menu_asset_models
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_list
+msgid "Asset Models"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.actions.act_window,name:custom_asset_management.action_assets
+#: model:ir.ui.menu,name:custom_asset_management.menu_asset_assets
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_list
+msgid "Assets"
+msgstr ""
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Close"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_asset__state__closed
+msgid "Closed"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__company_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__company_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__company_id
+msgid "Company"
+msgstr ""
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Compute Depreciation"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__create_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__create_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__create_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__create_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__cumulative_amount
+msgid "Cumulative Amount"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__currency_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__current_book_value
+msgid "Current Book Value"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_model__depreciation_method__declining_balance
+msgid "Declining-balance"
+msgstr ""
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Depreciable amount must be greater than 0."
+msgstr ""
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_model_form
+msgid "Depreciation"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__depreciation_date
+msgid "Depreciation Date"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__move_id
+msgid "Depreciation Entry"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__depreciation_expense_account_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__depreciation_expense_account_id
+msgid "Depreciation Expense Account"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__journal_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__journal_id
+msgid "Depreciation Journal"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__depreciation_method
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__depreciation_method
+msgid "Depreciation Method"
+msgstr ""
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Depreciation Rules"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__depreciation_schedule_ids
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Depreciation Schedule"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_account_move__display_name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__display_name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__display_name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_asset__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__duration
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__duration
+msgid "Duration (Months)"
+msgstr ""
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Duration must be greater than 0."
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__fixed_asset_account_id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__fixed_asset_account_id
+msgid "Fixed Asset Account"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_account_move__id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__id
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__id
+msgid "ID"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model,name:custom_asset_management.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__write_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__write_uid
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__write_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_depreciation_line__write_date
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__name
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__name
+msgid "Name"
+msgstr ""
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "No general journal found to post depreciation entries."
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__original_value
+msgid "Original Value"
+msgstr ""
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Original value must be greater than 0."
+msgstr ""
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Please set the purchase date first."
+msgstr ""
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Post Due Depreciation"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__purchase_date
+msgid "Purchase Date"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_asset__state__running
+msgid "Running"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__salvage_value_rate
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_model__salvage_value_rate
+msgid "Salvage Value Rate (%)"
+msgstr ""
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Set Running"
+msgstr ""
+
+#. module: custom_asset_management
+#: model_terms:ir.ui.view,arch_db:custom_asset_management.view_asset_asset_form
+msgid "Source"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__purchase_move_id
+msgid "Source Bill"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__purchase_move_line_id
+msgid "Source Bill Line"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields,field_description:custom_asset_management.field_asset_asset__state
+msgid "State"
+msgstr ""
+
+#. module: custom_asset_management
+#: model:ir.model.fields.selection,name:custom_asset_management.selection__asset_model__depreciation_method__straight_line
+msgid "Straight-line"
+msgstr ""
+
+#. module: custom_asset_management
+#. odoo-python
+#: code:addons/custom_asset_management/models/asset_asset.py:0
+msgid "Unsupported depreciation method."
+msgstr ""
